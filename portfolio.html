@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>作品集 | 沈宣武</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="mac-window">
+    <header class="window-bar">
+      <div class="window-buttons">
+        <span class="btn close"></span>
+        <span class="btn minimize"></span>
+        <span class="btn maximize"></span>
+      </div>
+      <div class="window-title">作品集</div>
+    </header>
+    <nav class="main-nav">
+      <a class="nav-logo" href="index.html">沈宣武</a>
+      <div class="nav-links">
+        <a href="index.html">首頁</a>
+        <a href="experience.html">專業經歷</a>
+        <a href="contact.html">聯絡我</a>
+      </div>
+    </nav>
+    <main class="page-content">
+      <section class="section-panel">
+        <div class="section-header">
+          <h2>作品集</h2>
+          <p>呈現我在 Java Web 開發與系統整合專案上的實務成果。</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>聊天機器人客服平台</h3>
+            <p>整合 LINE、Facebook 與內部客服系統，提升客服效率並支援多樣化對話場景。</p>
+            <button class="button tertiary" data-modal="modal1">查看詳情</button>
+          </article>
+          <article class="project-card">
+            <h3>Spring Boot 微服務重構</h3>
+            <p>協助現有系統從 Struts/JSP 遷移至 Spring MVC / Spring Boot，優化維護性與安全性。</p>
+            <button class="button tertiary" data-modal="modal2">查看詳情</button>
+          </article>
+          <article class="project-card">
+            <h3>電商系統維運</h3>
+            <p>維護富邦 momo 電商平台功能，支援活動頁、商品頁與資料報表匯出需求。</p>
+            <button class="button tertiary" data-modal="modal3">查看詳情</button>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-overlay" id="modal1">
+    <div class="modal-card">
+      <button class="modal-close">×</button>
+      <h3>聊天機器人客服平台</h3>
+      <p>負責文字客服系統與 chatbot 情境流程開發，整合 LINE、Facebook 以及客服後端系統。</p>
+      <ul>
+        <li>設計客服對話流程與 webhook 事件處理。</li>
+        <li>串接第三方平台與內部 Web Service / Socket。</li>
+        <li>確保系統可在多平台間穩定運作。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal2">
+    <div class="modal-card">
+      <button class="modal-close">×</button>
+      <h3>Spring Boot 微服務重構</h3>
+      <p>從 Struts / JSP 導入 Spring MVC 與 Spring Boot，將既有系統改寫為更具模組化與可維護性的架構。</p>
+      <ul>
+        <li>導入 Spring Boot、Spring Cloud 與 JPA。</li>
+        <li>優化系統結構，減少重複程式碼。</li>
+        <li>執行安全性檢測並落實 XSS / SQL 注入防護。</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="modal3">
+    <div class="modal-card">
+      <button class="modal-close">×</button>
+      <h3>電商系統維運</h3>
+      <p>支援富邦 momo 電商系統的活動頁與商品頁維運，並協助靜態資源部署與系統升級。</p>
+      <ul>
+        <li>維護電商產品頁面與活動頁功能。</li>
+        <li>協助靜態資源部署於 AWS S3。</li>
+        <li>參與 JSP/Servlet 框架下的系統改寫。</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
